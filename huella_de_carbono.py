@@ -3,28 +3,6 @@
  TP - Green Software: Medición de Huella de Carbono con CodeCarbon
 ================================================================================
 
-Este script ejecuta cuatro cargas de trabajo computacionalmente intensivas
-(multiplicación de matrices, cálculo de números primos, ordenamiento de
-grandes volúmenes de datos y hashing criptográfico) mientras mide el consumo
-energético y las emisiones de CO2 asociadas usando la librería CodeCarbon.
-
-Características demostradas de CodeCarbon:
-  - EmissionsTracker con configuración avanzada (proyecto, país, modo de
-    tracking, guardado en CSV, nivel de logging, etc.)
-  - Medición granular por tarea con start_task() / stop_task()
-  - Acceso a datos detallados: energía de CPU/RAM/GPU, duración, tasa de
-    emisión, energía total consumida (kWh)
-  - Reporte final con equivalencias intuitivas (km en auto, cargas de
-    celular, árboles necesarios para compensar, etc.)
-  - Exportación automática a CSV (emissions_output/emissions.csv)
-
-Requisitos:
-    pip install codecarbon
-
-Duración total aproximada: 6 minutos (configurable en CONFIG).
-
-Autor: TP Green Software
-================================================================================
 """
 
 import os
