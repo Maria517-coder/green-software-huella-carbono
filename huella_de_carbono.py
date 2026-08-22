@@ -85,7 +85,7 @@ def fmt_time(seconds):
 
 
 # ==============================================================================
-# CARGAS DE TRABAJO (aquí va el "# Your code here" de la consigna)
+# CARGAS DE TRABAJO 
 # ==============================================================================
 
 def workload_matrix_multiplication(duration_sec):
