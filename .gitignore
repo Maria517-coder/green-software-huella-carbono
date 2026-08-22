@@ -1,0 +1,22 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Cachés y bytecode de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Resultados generados por CodeCarbon (se regeneran al correr el script)
+emissions_output/
+*.csv
+
+# Archivos de configuración de PyCharm / VS Code
+.idea/
+.vscode/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
